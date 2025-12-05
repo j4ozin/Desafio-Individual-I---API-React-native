@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "RickMortySearch",
+    "slug": "rick-morty-search",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      }
+    }
+  }
+}
